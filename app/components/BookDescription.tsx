@@ -82,7 +82,7 @@ export const BookDescription = () => {
                             In His Own Words
                         </span>
                         <p className={`text-gray-600 text-sm sm:text-base ${figTree.className}`}>
-                            Venerable Gnanaloka on meeting his teacher and the 25 years of notes behind this book
+                            Venerable Gnanaloka on meeting his teacher and the story behind this book
                         </p>
                     </div>
                 </div>
